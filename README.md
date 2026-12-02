@@ -4,7 +4,7 @@
 
 # Spencer H. Walker
 
-I study **philosophy at the University of Denver**, with a focus on philosophy of mind, epistemology, and the relationship between human cognition and artificial intelligence. My earlier **B.S. in Neuroscience & Cognitive Science from the University of Arizona** informs an interdisciplinary approach that connects philosophical questions with empirical methods and research software.
+I study **philosophy at the University of Denver**, with a focus on philosophy of mind, epistemology, and the relationship between human cognition and artificial intelligence. My earlier work in neurotechnolgy informs an interdisciplinary approach that connects philosophical questions with empirical methods and research software.
 
 Much of my work asks what it means for an AI system to *appear* intelligent, how we assess what it actually does, and when people are justified in trusting its responses. I also founded **[Nurowerx](https://nurowerx.com)**, where I work on research and technical development in intelligent systems.
 
