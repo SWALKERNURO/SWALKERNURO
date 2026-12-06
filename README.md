@@ -46,6 +46,7 @@ Explore the [research profile](https://github.com/SWALKERNURO/living-field/blob/
 
 | Project | Research purpose |
 | :--- | :--- |
+| **[Anthill](https://github.com/SWALKERNURO/road-through-the-anthill)** | Move an anthill between two proposed roads and compare how AI models respond while journey times stay fixed. [Run the experiment](https://swalkernuro.github.io/road-through-the-anthill/compare.html). |
 | **[Nurowerx Research Stack](https://github.com/SWALKERNURO/research-stack)** · Nurowerx | Public v0.1.0: TRACE, LOOP, LENS and FRAME; 54 passing automated tests, cross-platform reproduction, original NRS-Bench fixtures and three technical reports. [Release](https://github.com/Nurowerx/research-stack/releases/tag/v0.1.0). Synthetic validation; no independent-party replication claimed. |
 | **[Living Field](https://github.com/SWALKERNURO/living-field)** | Exploratory EEG/EOG visualization, aperiodic signal structure, and comparisons across recording conditions. |
 | **[Pink Noise Relational Field / NoiseColor](https://github.com/SWALKERNURO/pink-noise-relational-field)** | EEG/EOG visualization and a local-first tool for exploring audio spectral color. [Try NoiseColor](https://swalkernuro.github.io/pink-noise-relational-field/noisecolor/). |
