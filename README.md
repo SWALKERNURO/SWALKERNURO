@@ -65,6 +65,9 @@ My academic and technical interests bring together philosophical argument, cogni
 
 **Academic coursework**
 
+- **[University of Colorado Boulder — Mind and Machine](https://coursera.org/verify/specialization/60D621DAF0RW)** — Four-course specialization in human cognition, artificial intelligence, and computational vision.
+- **[University of Washington — Computational Neuroscience](https://coursera.org/verify/VGQZGWFWWZWZ)** — Computational approaches to how neurons encode and process information.
+- **[Johns Hopkins University — Neuroscience and Neuroimaging](https://coursera.org/verify/specialization/0DYPB62HL4KK)** — Four-course specialization in neuroimaging, including fMRI and data analysis in R.
 - **[Harvard CS50 — Introduction to Artificial Intelligence with Python](https://cs50.harvard.edu/certificates/0d86c122-ee78-41d1-a2a1-274c6548ac1c)** — AI algorithms, search, and machine learning.
 - **[Harvard CS50 — Web Programming with Python and JavaScript](https://cs50.harvard.edu/certificates/41541487-1819-424e-9525-c3a6549efb22)** — Completed six web programming projects.
 - **[Harvard CS50 — Introduction to Programming with Python](https://cs50.harvard.edu/certificates/f382e48a-6236-4fab-b397-a6b7ed546991)** — Python programming and software fundamentals.
@@ -78,6 +81,8 @@ My academic and technical interests bring together philosophical argument, cogni
 
 **Professional credentials and applied training**
 
+- **[GitHub — Building Agentic AI Apps with GitHub Copilot SDK](https://coursera.org/verify/professional-cert/0JXNJJNBML2B)** — Six-course Professional Certificate covering conversational agents, tool integration, and testing.
+- **[Google Cybersecurity Professional Certificate](https://coursera.org/verify/professional-cert/EBN6B435YRYP)** — Nine courses in security risk, threat detection, and incident response.
 - **[Oracle University — Agentic AI Foundations Associate](https://mylearn.oracle.com/ou/learning-path/become-an-oci-agentic-ai-foundations-associate/163239)** — Agentic AI concepts and workflows.
 - **[Microsoft / freeCodeCamp — Foundational C# Developer Certification](https://freecodecamp.org/certification/shwalker/foundational-c-sharp-with-microsoft)** — C# programming and software development.
 - **[Cisco Networking Academy — Data Science Essentials with Python](https://www.netacad.com/recognitions/verify/d02e6d2c-3866-4757-8d3a-6ad2f1327274)** — Python-based data science and analysis.
