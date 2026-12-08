@@ -66,6 +66,7 @@ My academic and technical interests bring together philosophical argument, cogni
 **Academic coursework**
 
 - **[Harvard CS50 — Introduction to Artificial Intelligence with Python](https://cs50.harvard.edu/certificates/0d86c122-ee78-41d1-a2a1-274c6548ac1c)** — AI algorithms, search, and machine learning.
+- **[Harvard CS50 — Web Programming with Python and JavaScript](https://cs50.harvard.edu/certificates/41541487-1819-424e-9525-c3a6549efb22)** — Completed six web programming projects.
 - **[Harvard CS50 — Introduction to Programming with Python](https://cs50.harvard.edu/certificates/f382e48a-6236-4fab-b397-a6b7ed546991)** — Python programming and software fundamentals.
 - **[Harvard CS50 — Introduction to Databases with SQL](https://cs50.harvard.edu/certificates/314c6063-b010-48c1-b473-8d19ceb6b38c)** — Relational databases and SQL.
 - **[Harvard CS50 — Introduction to Programming with R](https://cs50.harvard.edu/certificates/bec999f5-0cb4-4098-b035-c176b1116f39)** — R programming and data analysis.
