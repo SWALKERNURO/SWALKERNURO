@@ -82,6 +82,7 @@ My academic and technical interests bring together philosophical argument, cogni
 **Professional credentials and applied training**
 
 - **[GitHub — Building Agentic AI Apps with GitHub Copilot SDK](https://coursera.org/verify/professional-cert/0JXNJJNBML2B)** — Six-course Professional Certificate covering conversational agents, tool integration, and testing.
+- **[Google AI Professional Certificate](https://coursera.org/verify/professional-cert/VMYCEZ5S68X2)** — Eight courses in using AI for research, writing, data analysis, and app development. [Certificate PDF](./credentials/google-ai-professional-certificate.pdf)
 - **[Google Cybersecurity Professional Certificate](https://coursera.org/verify/professional-cert/EBN6B435YRYP)** — Nine courses in security risk, threat detection, and incident response.
 - **[Oracle University — Agentic AI Foundations Associate](https://mylearn.oracle.com/ou/learning-path/become-an-oci-agentic-ai-foundations-associate/163239)** — Agentic AI concepts and workflows.
 - **[Microsoft / freeCodeCamp — Foundational C# Developer Certification](https://freecodecamp.org/certification/shwalker/foundational-c-sharp-with-microsoft)** — C# programming and software development.
