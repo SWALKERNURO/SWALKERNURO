@@ -65,6 +65,12 @@ My academic and technical interests bring together philosophical argument, cogni
 
 **Academic coursework**
 
+- **[Duke University — Medical Neuroscience](https://coursera.org/verify/BB73BNCIKWRV)** — Online coursework in neuroscience.
+- **[University of Chicago — Understanding the Brain: The Neurobiology of Everyday Life](https://coursera.org/verify/Z26MRKPCOALB)** — Online coursework in neurobiology.
+- **[Duke University — Introduction to Logic and Critical Thinking](https://coursera.org/verify/specialization/2RLMHIEYFPO7)** — Four-course specialization in argument analysis, deductive and inductive reasoning, and fallacies.
+- **[Stanford Online — The AI Awakening: Implications for the Economy and Society](https://coursera.org/verify/350DPFXNRA04)** — Online coursework on AI and society.
+- **[Johns Hopkins University — Principles of fMRI 1](https://coursera.org/verify/JNHJV6HKK88S)** — Online coursework in functional neuroimaging.
+
 - **[University of Colorado Boulder — Mind and Machine](https://coursera.org/verify/specialization/60D621DAF0RW)** — Four-course specialization in human cognition, artificial intelligence, and computational vision.
 - **[University of Washington — Computational Neuroscience](https://coursera.org/verify/VGQZGWFWWZWZ)** — Computational approaches to how neurons encode and process information.
 - **[Johns Hopkins University — Neuroscience and Neuroimaging](https://coursera.org/verify/specialization/0DYPB62HL4KK)** — Four-course specialization in neuroimaging, including fMRI and data analysis in R.
